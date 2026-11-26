@@ -6,6 +6,7 @@
 
         <title>{{ config('app.name', 'Laravel') }}</title>
         <h1>Welcome to Laravel - Version B</h1>
+        <h1>Welcome to Laravel - Version A</h1>
 <p>Updated using feature-update branch.</p>
 
         @fonts
