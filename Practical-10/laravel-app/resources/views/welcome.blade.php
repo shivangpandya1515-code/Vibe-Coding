@@ -5,7 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
 
         <title>{{ config('app.name', 'Laravel') }}</title>
-        <h1>Practical-10 - Git and GitHub Version Management</h1>
+        <h1>Welcome to Laravel - Version A</h1>
 <p>Updated using feature-update branch.</p>
 
         @fonts
